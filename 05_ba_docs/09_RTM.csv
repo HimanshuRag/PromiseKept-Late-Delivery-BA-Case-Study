@@ -1,0 +1,7 @@
+Business goal,Requirement,User story,Priority,UAT case
+Lower the late rate,FR-1,US-1,Must,"UAT-1, UAT-2"
+Lower the late rate,FR-2,US-2,Must,UAT-3
+Lower the late rate,FR-3,US-3,Should,UAT-4
+Lower the late rate,FR-4,US-4,Should,UAT-5
+Keep customer trust,FR-5,US-5,Should,UAT-6
+Lower the late rate,FR-2,US-6,Could,UAT-7

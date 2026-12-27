@@ -1,0 +1,25 @@
+Work item ID,Parent,Summary,Work type,Description,Priority,Story Points,Labels
+1,,E1 Data and analysis,Epic,Find where and why orders are late.,High,,epic
+2,,E2 Requirements and alerts,Epic,Document the solution. Alert stories stay in the backlog: they describe the proposed system.,High,,epic
+3,,E3 Dashboard and UAT,Epic,Build and test the dashboard.,High,,epic
+4,1,Set up the data folder and check the files,Task,"Done when: 9 CSV files. orders has 99,441 rows.",Medium,1,sprint-1
+5,1,Set up the Jira board,Task,Done when: Scrum board with 3 epics and this backlog.,Medium,1,sprint-1
+6,1,Explore customers in Excel,Task,"Done when: 99,441 rows, 96,096 people, SP 41,746.",Medium,2,sprint-1
+7,1,Create tables and import the CSV files,Task,Done when: 8 tables. Row counts match file_check.csv.,Medium,3,sprint-2
+8,1,Run the data checks,Task,"Done when: 1,359 orders shipped before approval, 23 delivered before shipping.",Medium,2,sprint-2
+9,1,Build vw_orders,Task,"Done when: 95,082 rows, one per order.",Medium,3,sprint-2
+10,1,Answer the 12 business questions,Task,Done when: Late rate 6.85%. One line of meaning for each answer.,Medium,5,sprint-2
+11,1,Build the Excel checks and Pareto,Task,Done when: Excel matches SQL. 347 sellers make 80% of missed deadlines.,Medium,3,sprint-3
+12,1,Write the 5 Whys and impact sheet,Task,Done when: New late rate 5.27% at the 50% assumption.,Medium,3,sprint-3
+13,2,Draw the as-is and to-be maps,Task,Done when: 4 swimlanes. New steps in red.,Medium,2,sprint-4
+14,2,Write the BRD and FRD,Task,Done when: Every number matches SQL.,Medium,5,sprint-4
+15,3,Load data and build the star schema,Task,"Done when: 3 relationships, one to many.",Medium,3,sprint-5
+16,3,Write the DAX measures,Task,Done when: Late % shows 6.85%.,Medium,3,sprint-5
+17,3,Build the 3 dashboard pages,Task,"Done when: Overview, Root cause, Sellers.",Medium,5,sprint-5
+18,3,Run UAT and fix bugs,Task,Done when: Dashboard tests have an actual result.,Medium,2,sprint-5
+19,2,US-1 A list of at-risk orders,Story,"As an operations executive, I want a list of at-risk orders, so that I can chase the courier before the promise breaks. Acceptance: Given an order is with the courier and the promised date is 3 days away or less, when the list refreshes, then the order is shown. Given an order is delivered, when the list refreshes, then it is not shown.",High,5,proposed-system
+20,3,US-2 Late % by route,Story,"As an operations head, I want Late % by route, so that I know which route to fix first. Acceptance: Given I open the Root cause page, when I look at SP to RJ, then I see 14.25%, the same as SQL.",High,3,sprint-5
+21,2,US-3 A reminder before my handover deadline,Story,"As a seller, I want a reminder before my handover deadline, so that I hand over on time. Acceptance: Given a parcel is not handed over, when 24 hours remain, then I get one reminder. Given I have handed over, when 24 hours remain, then I get no reminder.",Medium,3,proposed-system
+22,2,US-4 A warning in busy weeks,Story,"As an operations head, I want a warning in busy weeks, so that I can arrange extra capacity. Acceptance: Given weekly Late % is above 8%, when the week closes, then I get a warning. Given it is 8% or less, then I get none.",Medium,3,proposed-system
+23,2,US-5 A revised date when my order is at risk,Story,"As a customer, I want a revised date when my order is at risk, so that I can plan. Acceptance: Given my order is at risk, when I open it, then I see the revised date.",Medium,5,proposed-system
+24,3,US-6 To filter by category,Story,"As an analyst, I want to filter by category, so that I can compare products. Acceptance: Given I pick a category, when the page updates, then every visual changes.",Low,2,sprint-5
