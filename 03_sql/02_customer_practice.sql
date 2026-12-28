@@ -27,6 +27,8 @@ ORDER BY total_rows DESC
 LIMIT 7;
 
 -- Q4. Zip codes that start with 0
+-- The CSV stores the prefix without its leading zero (for example 01310 is saved as 1310),
+-- so LIKE '0%' finds nothing. Pad the prefix back to 5 characters before checking.
 SELECT COUNT(*) AS zip_starts_with_zero
 FROM customers
-WHERE customer_zip_code_prefix LIKE '0%';
+WHERE LPAD(customer_zip_code_prefix, 5, '0') LIKE '0%';
